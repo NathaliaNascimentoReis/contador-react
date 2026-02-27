@@ -15,11 +15,11 @@ export default function App() {
                 <TouchableOpacity onPress={incrementar}>
                     <Text style={styles.contadorBotao}>+</Text>
                 </TouchableOpacity>
+                <TouchableOpacity onPress={resetar}>
+                    <Text style={styles.resetarBotao}>Reset</Text>
+                </TouchableOpacity>
                 <TouchableOpacity onPress={decrementar}>
                     <Text style={styles.contadorBotao}>-</Text>
-                </TouchableOpacity>
-                <TouchableOpacity onPress={resetar}>
-                    <Text style={styles.contadorBotao}>x</Text>
                 </TouchableOpacity>
             </View>
             <Text style={styles.numero}>{contador}</Text>
@@ -43,19 +43,29 @@ const styles = StyleSheet.create({
     botoes: {
         flexDirection: 'row',
         width: 250,
-        height: 85,
+        height: 70,
         backgroundColor: '#fff',
         alignItems: 'center',
         justifyContent: 'center',
         borderRadius: 5,
-        gap: 35,
+        gap: 20,
         marginTop: 20,
     },
     contadorBotao: {
         width: 45,
-        height: 45,
+        height: 40,
         borderRadius: 5,
         fontSize: 23,
+        textAlign: 'center',
+        justifyItems: 'center;',
+        color: '#fff',
+        backgroundColor: '#aa8f9e',
+    },
+    resetarBotao: {
+        width: 85,
+        height: 40,
+        borderRadius: 5,
+        fontSize: 20,
         textAlign: 'center',
         justifyItems: 'center;',
         color: '#fff',
